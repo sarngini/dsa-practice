@@ -12,3 +12,16 @@ class Solution:
             main["".join(sorted(word))].append(word)
 
         return list(main.values())
+
+    def groupAnagramsMuchWorse(self, strs: list[str]) -> list[list[str]]:
+        from collections import defaultdict
+
+        main_list = defaultdict(list)
+
+        for i in strs:
+            val = sorted(list(i))
+            print(val)
+            main_list["".join(val)].append(i)
+
+        return list(main_list.values())
+    
