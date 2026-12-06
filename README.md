@@ -12,6 +12,8 @@ To begin learning how to actually use code beyond simply learning it, I want to 
 | Day 3 | 125. Valid Palindrome | Easy | Two Pointers | 🟢 Green | Day 15 |
 | Day 3 | 167. Two Sum II | Medium | Two Pointers | 🟢 Green | Day 15 |
 | Day 3 | 11. Container with Most Water | Medium | Two Pointers | 🟡 Yellow | Day 15 |
+| Day 4 | 121. Best Time to Buy and Sell Stock | Easy | Two Pointers | 🟡 Yellow | Day 15 |
+
 
 
 
