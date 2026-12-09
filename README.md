@@ -20,6 +20,10 @@ To begin learning how to actually use code beyond simply learning it, I want to 
 | Day 8 | 141. Linked List Cycle | Easy | Linked Lists | 🟢 Green | Day 25 |
 | Day 9 | 20. Valid Parenthesis | Easy | Stack | 🟢 Green | Day 25 | 
 | Day 9 | 155. Min Stack | Medium | Stack | 🟢 Green | Day 25 | 
+| Day 9 | 226. Invert Binary Tree | Easy | Binary Tree | 🟡 Yellow | Day 25 |
+| Day 9 | 104. Max Depth of a Binary Tree | Easy | Binary Tree | 🟢 Green | Day 25 | 
+| Day 9 | 100. Same Tree | Easy | Binary Tree | 🟡 Yellow | Day 25 | 
+
 
 
 
