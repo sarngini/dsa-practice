@@ -14,11 +14,12 @@ To begin learning how to actually use code beyond simply learning it, I want to 
 | Day 3 | 11. Container with Most Water | Medium | Two Pointers | 🟡 Yellow | Day 15 |
 | Day 4 | 121. Best Time to Buy and Sell Stock | Easy | Sliding Window | 🟡 Yellow | Day 15 |
 | Day 5 | 3. Longest Substring without Repeats | Medium | Sliding Window | 🟡 Yellow | Day 20 |
-| Day 6 | 424. Longest Repeating Character Replacemnt | Medium | Two Pointers | 🔴 Red | Day 20 |
+| Day 6 | 424. Longest Repeating Character Replacement | Medium | Two Pointers | 🔴 Red | Day 20 |
 | Day 6 | 206. Reverse Linked Lists | Easy | Linked Lists | 🟡 Yellow | Day 20 |
 | Day 7 | 21. Merge Two Sorted Lists | Easy | Linked Lists | 🟡 Yellow | Day 20 |
 | Day 8 | 141. Linked List Cycle | Easy | Linked Lists | 🟢 Green | Day 25 |
-
+| Day 9 | 20. Valid Parenthesis | Easy | Stack | 🟢 Green | Day 25 | 
+| Day 9 | 155. Min Stack | Medium | Stack | 🟢 Green | Day 25 | 
 
 
 
