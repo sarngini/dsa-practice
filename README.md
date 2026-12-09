@@ -17,6 +17,7 @@ To begin learning how to actually use code beyond simply learning it, I want to 
 | Day 6 | 424. Longest Repeating Character Replacemnt | Medium | Two Pointers | 🔴 Red | Day 20 |
 | Day 6 | 206. Reverse Linked Lists | Easy | Linked Lists | 🟡 Yellow | Day 20 |
 | Day 7 | 21. Merge Two Sorted Lists | Easy | Linked Lists | 🟡 Yellow | Day 20 |
+| Day 8 | 141. Linked List Cycle | Easy | Linked Lists | 🟢 Green | Day 25 |
 
 
 
