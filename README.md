@@ -24,6 +24,10 @@ To begin learning how to actually use code beyond simply learning it, I want to 
 | Day 9 | 104. Max Depth of a Binary Tree | Easy | Binary Tree | 🟢 Green | Day 25 | 
 | Day 9 | 100. Same Tree | Easy | Binary Tree | 🟡 Yellow | Day 25 | 
 | Day 9 | 102. Binary Tree Level Order Traversal | Medium | Breadth-First Search | 🔴 Red | Day 25 | 
+| Day 9 | 136. Single Number | Easy | Bitwise Operator | 🟡 Yellow | Day 25 | 
+| Day 9 | 704. Binary Search | Easy | BST | 🟡 Yellow | Day 25 | 
+
+
 
 
 
