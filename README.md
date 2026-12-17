@@ -1,6 +1,6 @@
 # My 30-Day DSA Tracker
 
-To begin learning how to actually use code beyond simply learning it, I want to track my progress in working on LeetCode practice problems. 
+To begin learning how to actually use code beyond simply learning it, I want to track my progress in working on LeetCode practice problems. I will revisit every problem and note if it became more intuitive over time. 
 
 | Date | Problem | Difficulty | Pattern | Status | Next Review |
 | :--- | :--- | :--- | :--- | :--- | :--- |
