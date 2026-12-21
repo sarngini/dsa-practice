@@ -26,7 +26,7 @@ To begin learning how to actually use code beyond simply learning it, I want to 
 | Day 9 | 102. Binary Tree Level Order Traversal | Medium | Breadth-First Search | 🔴 Red | Day 25 | 
 | Day 9 | 136. Single Number | Easy | Bitwise Operator | 🟡 Yellow | Day 25 | 
 | Day 9 | 704. Binary Search | Easy | BST | 🟡 Yellow | Day 25 | 
-
+| Day 9 | 143. Reorder List | Medium | Linked Lists | 🔴 Red | Day 30 |
 
 
 
