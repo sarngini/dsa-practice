@@ -8,6 +8,10 @@ class Solution:
         """
         Do not return anything, modify head in-place instead.
         O(n) runtime and O(1) space complexity
+
+        Truly, no idea how to even attempt to solve this problem.
+        As a combination of several different strategies, I need to figure out how to work through
+        the thought process of this. 
         """
 
         slow = head
