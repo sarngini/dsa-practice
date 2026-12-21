@@ -4,6 +4,7 @@ class Solution:
         even though the final output is 1-indexed, python is still 0-indexed. 
         the final answer should be found
         and then increased by 1 each
+        >> resolve on dec 13, same solution
         """
         l = 0
         r = len(numbers) -1
