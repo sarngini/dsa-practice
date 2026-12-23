@@ -27,7 +27,7 @@ To begin learning how to actually use code beyond simply learning it, I want to 
 | Day 10 | 136. Single Number | Easy | Bitwise Operator | 🟡 Yellow | Day 25 | 
 | Day 10 | 704. Binary Search | Easy | BST | 🟡 Yellow | Day 25 | 
 | Day 10 | 143. Reorder List | Medium | Linked Lists | 🔴 Red | Day 30 |
-| Day 11 | 572. Subtree of another Tree | Binary Tree | 🟡 Yellow | Day 30 | 
+| Day 11 | 572. Subtree of another Tree | Easy | Binary Tree | 🟡 Yellow | Day 30 | 
 
 
 
